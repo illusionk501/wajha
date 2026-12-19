@@ -42,4 +42,4 @@ MySQL 8.0.16 or newer is needed because of the CHECK constraints.
 ## Notes
 
 - The prices and dates are sample data for the course, not real flights.
-- Photos are from Unsplash.
+

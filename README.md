@@ -4,7 +4,7 @@ A database project for the course ITEC 211 (Database Concepts and Design).
 It is a tourism system for four Saudi cities: Riyadh, Jeddah, Jazan and AlUla.
 The project has a MySQL database and a simple web page connected to the same idea.
 
-Live page: https://YOUR-LINK-HERE
+Live page: https://illusionk501.github.io/wajha/
 
 ## Files
 
